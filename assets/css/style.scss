@@ -1,7 +1,7 @@
 ---
 ---
 
-@import "{{ jekyll-theme-hacker }}";
+@import "{{ site.theme }}";
 
 /* Empêche le défilement horizontal global */
 html, body {
