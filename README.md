@@ -2,11 +2,6 @@
 
 Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir pour progresser en ski alpin : matériel, posture, répartition du poids, techniques de piste, manœuvres, hors-piste (incluant les apports de l'article GUMS Paris sur l'avalement, l'orientation du buste en neige profonde, les trous, la pente raide, la godille et les traversées encombrées), sécurité, exercices pratiques et glossaire complet.
 
-> **Copyright & Crédits**
-> - **Schémas techniques GUMS Paris (schémas 1 à 9) :** © 2026 GUMS Paris — Philippe Ungerer, avec l'aide de David Game et Dominique Gosset. Source : [Conseils pour skier mieux — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques/163-conseils-skier-mieux). Les schémas de l'article original sont destinés à faire réfléchir et non à servir de modèle rigide ; aucune vérité unique n'existe en ski.
-> - **Autres schémas et illustrations du guide** (`images/anatomie-ski.webp`, `images/cambre-rocker.webp`, `images/virage-carving.jpg`, `images/bosses.png`) : schémas pédagogiques créés / générés pour ce guide — © auteurs / contributeurs du dépôt `foblin/guide-ski`. Tous droits réservés (ou licence à préciser selon celle du dépôt).
-> - **Autres conseils utiles en montagne :** [Conseils techniques — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques).
-
 ---
 
 ## Sommaire
@@ -389,4 +384,6 @@ Pratique axée sur la créativité, les modules (kickers, rails, boxes) et l'eng
 - **Autres conseils utiles en montagne :** [Conseils techniques — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques)
 - **Crédits images :**
   - `images/gums-schema-01-bosses.png` à `images/gums-schema-09-traversee.png` : © 2026 GUMS Paris — Philippe Ungerer, avec l'aide de David Game et Dominique Gosset. Source : [Conseils pour skier mieux — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques/163-conseils-skier-mieux).
-  - `images/anatomie-ski.webp`, `images/cambre-rocker.webp`, `images/virage-carving.jpg`, `images/bosses.png` : schémas pédagogiques créés / générés pour ce guide — © auteurs / contributeurs du dépôt `foblin/guide-ski`.
+- `images/anatomie-ski.webp`, `images/cambre-rocker.webp` © https://ridepark.com/ (https://ridepark.com/ski/bases-ski/les-differentes-parties-dun-ski/
+  - `images/virage-carving.jpg` © https://mementoski.com/ 'https://mementoski.com/progression-ski/ski-classe-4/ski-classe-4-virages/)
+  - `images/virage-carving.jpg`, `images/bosses.png` : schémas pédagogiques créés / générés pour ce guide — © auteurs / contributeurs du dépôt `foblin/guide-ski`.
