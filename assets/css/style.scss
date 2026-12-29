@@ -1,0 +1,33 @@
+---
+---
+
+@import "{{ jekyll-theme-hacker }}";
+
+/* Empêche le défilement horizontal global */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Force les images et vidéos à ne pas dépasser de l'écran */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Force les longs mots et URLs à revenir à la ligne */
+body, p, li, a {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Rend les blocs de code et tableaux scrollables à l'intérieur d'eux-mêmes
+   sans élargir toute la page */
+pre, code, table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  display: block;
+}
