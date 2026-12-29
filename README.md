@@ -1,6 +1,10 @@
 # Guide Complet du Ski Alpin : du Chasse-Neige au Freeride
 
-Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir pour progresser en ski alpin : matériel, posture, répartition du poids, techniques de piste, manœuvres, hors-piste, sécurité, exercices pratiques et panorama des disciplines du ski.
+Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir pour progresser en ski alpin : matériel, posture, répartition du poids, techniques de piste, manœuvres, hors-piste (incluant les apports de l'article GUMS Paris sur l'avalement, l'orientation du buste en neige profonde, les trous, la pente raide, la godille et les traversées encombrées), sécurité, exercices pratiques et glossaire complet.
+
+> **Copyright & Crédits**
+> * Schémas techniques GUMS Paris (schémas 1 à 9) : © 2026 GUMS Paris — Philippe Ungerer, avec l'aide de David Game et Dominique Gosset. Source : [Conseils pour skier mieux — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques/163-conseils-skier-mieux).
+> * Les schémas de l'article original sont destinés à faire réfléchir et non à servir de modèle rigide ; aucune vérité unique n'existe en ski.
 
 ---
 
@@ -10,7 +14,7 @@ Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir po
 3. [Progression sur piste : du chasse-neige au carving](#3-progression-sur-piste--du-chasse-neige-au-carving)
 4. [Techniques de piste avancées : le problème et la solution](#4-techniques-de-piste-avancées--le-problème-et-la-solution)
 5. [Manœuvres utiles et transitions (pas à pas)](#5-manœuvres-utiles-et-transitions-pas-à-pas)
-6. [Freeride (Hors-Piste) : bord de piste vs hors-piste intégral](#6-freeride-hors-piste--bord-de-piste-vs-hors-piste-intégral)
+6. [Freeride & Randonnée (Hors-Piste) : bord de piste, hors-piste intégral et apports GUMS Paris](#6-freeride--randonnée-hors-piste--bord-de-piste-hors-piste-intégral-et-apports-gums-paris)
 7. [Logistique, conditions difficiles et sécurité](#7-logistique-conditions-difficiles-et-sécurité)
 8. [Erreurs classiques, exercices et glossaire complet (neiges, termes & pratiques)](#8-erreurs-classiques-exercices-et-glossaire-complet-neiges-termes--pratiques)
 
@@ -122,19 +126,23 @@ L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage
 * **Pourquoi la godille est la solution :** en enchaînant des virages très courts et rythmés dans un couloir étroit, on casse continuellement la vitesse sans jamais laisser les skis accélérer.
 * **Exécution :** buste strictement verrouillé face à la pente, planté de bâton rapide et régulier, pivotement vif des deux jambes sous le bassin suivi d'une prise de carre franche à chaque fin de mini-courbe.
 
-### Le ski dans les bosses (champs de bosses)
-* **Le problème initial :** skier dans des bosses jambes tendues transforme chaque bosse en tremplin : le skieur est éjecté en l'air, perd le contact avec la neige et retombe brutalement en arrière dans le creux suivant.
-* **Pourquoi l'absorption est la solution :** en dissociant le mouvement vertical des jambes de celui du buste, la tête et les épaules suivent une ligne presque droite tandis que les jambes jouent le rôle d'amortisseurs.
+### Le ski dans les bosses et les trous (avalement)
+* **Le problème initial :** skier dans des bosses jambes tendues transforme chaque bosse en tremplin : le skieur est éjecté en l'air, perd le contact avec la neige (en particulier dans les creux, où l'on ne peut plus corriger l'équilibre avant/arrière ou gauche/droite) et retombe brutalement en arrière.
+* **Pourquoi l'avalement est la solution :** en dissociant le mouvement vertical des jambes de celui du buste, la tête et les épaules suivent une trajectoire aussi rectiligne que possible tandis que les jambes jouent le rôle d'amortisseurs.
 
 ![Absorber un train de bosses](images/bosses.png)
+![GUMS Paris — Bosses schéma 1](images/gums-schema-01-bosses.png)
+![GUMS Paris — Bosses schéma 2](images/gums-schema-02-bosses.png)
+![GUMS Paris — Trou schéma 6](images/gums-schema-06-trou.png)
 
-* **Exécution :**
-  1. **Sur le sommet de la bosse :** pliez activement les genoux vers la poitrine (flexion) pour « avaler » la bosse. Les extrémités du ski étant dans le vide, c'est l'instant idéal pour pivoter sans effort.
-  2. **Dans le creux :** dépliez les jambes (extension) pour maintenir les skis collés à la neige et freiner avant la bosse suivante.
+* **Train de bosses :**
+  1. **Sur le sommet de la bosse :** pliez activement les genoux (flexion) pour « avaler » le relief et pivoter sans vous envoler.
+  2. **Dans le creux :** détendez les jambes (extension) pour garder le contact avec la neige et contrôler la vitesse.
+* **Creux / trous prononcés (congères, ravines, ruisseaux) :** fléchissez sérieusement *avant* d'aborder le bord du trou pour pouvoir détendre dans le creux, puis fléchissez à nouveau à la sortie si le bord est raide afin d'éviter d'être catapulté.
 
 ### Le planté de bâton détaillé
 * **Le problème initial :** sans repère rythmique, le skieur a tendance à laisser ses bras tomber en arrière, à bloquer son bassin et à déclencher ses virages trop tard.
-* **Pourquoi le planté de bâton est la solution :** il impose un tempo régulier et sert d'ancrage visuel et physique autour duquel le bassin passe vers l'avant.
+* **Pourquoi le planté de bâton est la solution :** il impose un tempo régulier et sert d'ancrage visuel et physique autour duquel le bassin passe vers l'avant. Selon l'approche GUMS Paris, il reste toutefois un **appoint utile** et non l'impulsion essentielle de rotation.
 * **Exécution :** un mouvement sec du **poignet** uniquement (jamais tout le bras), coude devant le corps, piquez le bâton aval devant et légèrement vers le bas juste avant l'allègement. *(Exception : en carving pur à haute vitesse, le bâton effleure à peine la neige).*
 
 ### Le schuss (ligne droite)
@@ -168,7 +176,7 @@ L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage
 
 ---
 
-## 6. Freeride (Hors-Piste) : bord de piste vs hors-piste intégral
+## 6. Freeride & Randonnée (Hors-Piste) : bord de piste, hors-piste intégral et apports GUMS Paris
 
 ### A. Hors-piste en bord de piste et gestion des transitions
 * **Transition Piste → Bord de piste :** avant de quitter le damé, réduisez l'angle de carre, resserrez légèrement les skis (pour créer une plateforme) et fléchissez les jambes pour absorber la marche ou la congère de bordure.
@@ -180,19 +188,42 @@ Dès que vous quittez le domaine balisé et sécurisé :
 * Portez le trio **DVA (sur soi, allumé en émission, jamais dans le sac), pelle et sonde**, et sachez vous en servir.
 * Ne partez jamais seul et respectez les distances de sécurité dans les pentes exposées.
 
-### Comment tourner en hors-piste (et pourquoi le virage brossé classique échoue)
-* **Le problème initial :** sur piste dure, un virage brossé consiste à transférer 80 % du poids sur le ski extérieur pour le faire « racler » la neige. En neige profonde, écraser brutalement un seul ski fait **plonger et couler** ce ski sous la surface, ce qui bloque la trajectoire et provoque une chute.
-* **La solution : répartition équilibrée (50/50) + cycle rebond/allègement + skis à plat.**
-  1. **Vitesse et centrage :** gardez assez de vitesse pour que les skis planent (effet ski nautique), tibias souples sur les languettes, mains légèrement plus hautes et devant.
-  2. **Compression (fin de virage) :** fléchissez chevilles, genoux et hanches pour compresser la neige sous les deux skis.
-  3. **Allègement / rebond :** remontez doucement comme un ressort. La neige renvoie les skis vers la surface et supprime la résistance.
-  4. **Pivotement simultané à plat :** pendant cette fraction de seconde d'allègement, pivotez **les deux jambes en même temps** dans la nouvelle direction, en gardant les skis beaucoup plus à plat que sur piste (pour éviter qu'une carre ne plonge).
+### C. Comment tourner en hors-piste (et apports GUMS Paris)
+* **Le problème initial :** sur piste dure, un virage brossé consiste à transférer 80 % du poids sur le ski extérieur pour le faire « racler » la neige. En neige profonde, écraser brutalement un seul ski fait **plonger et couler** ce ski sous la surface.
+* **La solution (répartition équilibrée ~50/50 + rebond/allègement + skis à plat) :**
+  1. **Vitesse et centrage :** gardez assez de vitesse pour que les skis planent, tibias souples sur les languettes, mains légèrement plus hautes et devant.
+  2. **Compression / allègement :** fléchissez pour absorber/comprimer, puis remontez doucement pour alléger.
+  3. **Pivotement simultané à plat :** pivotez les deux jambes ensemble en gardant les skis beaucoup plus à plat que sur piste.
 
-### Adaptation selon le type de neige hors-piste
+#### Maîtriser le virage en neige profonde (20–30°) — GUMS Paris
+![GUMS Paris — Virage raté schéma 3](images/gums-schema-03-virage-rate.png)
+![GUMS Paris — Virage réussi vue côté schéma 4](images/gums-schema-04-virage-cote.png)
+![GUMS Paris — Virage réussi vue face schéma 5](images/gums-schema-05-virage-face.png)
+
+* **Piège du déclenchement simultané :** déclencher la rotation en même temps que l'extension crée un élan excessif en fin de virage (remontée à contrepente, chute en arrière, mauvaise position pour enchaîner).
+* **Parade (inertie réduite) :** inspiré du slalom, **tournez le buste vers l'aval avant le mouvement d'extension (voire avant la flexion)** et gardez-le tourné vers l'aval en fin de virage. Le bras extérieur au virage doit rester bien en arrière plutôt que de tourner avec les skis.
+* **Entraînement préalable :** enchaînez rapidement sur piste (ex. ~8 virages en 10 s sur 20–30°) pour ancrer le buste aval, puis passez en profonde en pensant à **respirer profondément** (notamment sac au dos).
+
+#### Pente raide (35–40°) — GUMS Paris
+![GUMS Paris — Pente raide schéma 7](images/gums-schema-07-pente-raide.png)
+
+* **Virage bref :** éviter la vitesse excessive et le long dérapage en tournant fortement le buste vers l'aval avant le virage.
+* **Virage sauté :** extension forte pour décoller et pivoter plus vite dans un couloir étroit.
+* **Talons amont :** tirez les talons vers le haut (vers les fesses) lors de l'extension pour ne pas heurter la pente côté amont.
+* **Écartement :** évitez des jambes trop écartées (jambe aval tendue, jambe amont trop fléchie).
+
+#### Enchaînement de virages & traversée encombrée — GUMS Paris
+![GUMS Paris — Enchaînement schéma 8](images/gums-schema-08-enchainement.png)
+![GUMS Paris — Traversée encombrée schéma 9](images/gums-schema-09-traversee.png)
+
+* **Enchaînement :** gardez les épaules orientées vers l'aval en permanence pour ne pas perdre le tempo.
+* **Traversée encombrée (arbres, rochers) :** plutôt que de casser totalement la vitesse, faites **deux virages de faible amplitude** (vers la droite dans la ligne de plus grande pente, puis retour vers la direction initiale), précédés d'un bref dérapage vers l'amont si besoin, avec un léger dérapage en fin de second virage pour conserver une vitesse quasi identique.
+
+### D. Adaptation selon le type de neige hors-piste
 * **Poudreuse légère :** rythme fluide et rond, rebond doux, vitesse constante.
-* **Trafollée (tracée et bosselée) :** jambes très souples en amortisseurs permanents, buste immobile, poids réparti 50/50 pour ne pas se faire dévier par une trace dure.
-* **Croûtée (croûte qui casse sous le ski) :** bannissez les pivots brusques qui coincent la spatule sous la croûte. Privilégiez des extensions franches vers le haut pour sortir les skis de la croûte avant de tourner, ou des courbes très larges.
-* **Neige lourde / soupe de printemps :** la neige freine fort ; gardez les skis bien centrés, raccourcissez le geste et anticipez vos virages.
+* **Trafollée (tracée et bosselée) :** jambes très souples en amortisseurs permanents, buste immobile, poids réparti 50/50.
+* **Croûtée (croûte qui casse sous le ski) :** évitez les pivots brusques qui coincent la spatule ; privilégiez des extensions franches vers le haut ou des courbes larges.
+* **Neige lourde / soupe de printemps :** la neige freine fort ; gardez les skis centrés, raccourcissez le geste et anticipez.
 
 ---
 
