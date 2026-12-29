@@ -1,5 +1,6 @@
 title: Guide Complet du Ski
 description: Résumé des informations, techniques et termes à connaître pour skier.
+theme: jekyll-theme-hacker
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
