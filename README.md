@@ -144,6 +144,11 @@ L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage
 - **Le problème initial :** skier dans des bosses jambes tendues transforme chaque bosse en tremplin : le skieur est éjecté en l'air, perd le contact avec la neige (en particulier dans les creux, où l'on ne peut plus corriger l'équilibre avant/arrière ou gauche/droite) et retombe brutalement en arrière.
 - **Pourquoi l'avalement est la solution :** en dissociant le mouvement vertical des jambes de celui du buste, la tête et les épaules suivent une trajectoire aussi rectiligne que possible tandis que les jambes jouent le rôle d'amortisseurs.
 
+- **Train de bosses :**
+  1. **Sur le sommet de la bosse :** pliez activement les genoux (flexion) pour « avaler » le relief et pivoter sans vous envoler.
+  2. **Dans le creux :** détendez les jambes (extension) pour garder le contact avec la neige et contrôler la vitesse.
+- **Creux / trous prononcés (congères, ravines, ruisseaux) :** fléchissez sérieusement *avant* d'aborder le bord du trou pour pouvoir détendre dans le creux, puis fléchissez à nouveau à la sortie si le bord est raide afin d'éviter d'être catapulté.
+
 <p align="center">
   <img src="images/bosses.png" alt="Absorber un train de bosses" width="750" />
   <br />
@@ -162,16 +167,18 @@ L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage
   <em>GUMS Paris — Schéma 2 : Erreur classique dans les bosses — © 2026 GUMS Paris</em>
 </p>
 
+### Franchir un trou ou un creux isolé (congères, ruisseaux, cuvettes)
+- **Le problème initial :** aborder un creux jambes tendues fait « sauter » au-dessus de l'obstacle, avec perte de contrôle dans la descente et atterrissage brutal au fond ou sur la lèvre opposée.
+- **La solution :** anticiper le profil en inversant le tempo classique des bosses :
+  1. **Avant le bord :** fléchissez franchement les jambes pour préparer de la course utile.
+  2. **Dans le creux :** détendez/allongez les jambes pour coller au terrain et garder l'équilibre avant-arrière.
+  3. **À la sortie :** fléchissez à nouveau si la remontée est raide pour ne pas être catapulté.
+
 <p align="center">
   <img src="images/gums-schema-06-trou.png" alt="GUMS Paris — Trou schéma 6" width="600" />
   <br />
   <em>GUMS Paris — Schéma 6 : Aborder un trou / creux prononcé — © 2026 GUMS Paris</em>
 </p>
-
-- **Train de bosses :**
-  1. **Sur le sommet de la bosse :** pliez activement les genoux (flexion) pour « avaler » le relief et pivoter sans vous envoler.
-  2. **Dans le creux :** détendez les jambes (extension) pour garder le contact avec la neige et contrôler la vitesse.
-- **Creux / trous prononcés (congères, ravines, ruisseaux) :** fléchissez sérieusement *avant* d'aborder le bord du trou pour pouvoir détendre dans le creux, puis fléchissez à nouveau à la sortie si le bord est raide afin d'éviter d'être catapulté.
 
 ### Le planté de bâton détaillé
 - **Le problème initial :** sans repère rythmique, le skieur a tendance à laisser ses bras tomber en arrière, à bloquer son bassin et à déclencher ses virages trop tard.
