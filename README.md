@@ -24,7 +24,7 @@ Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir po
 
 Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fonctionne ou échoue selon le terrain.
 
-![Anatomie d'un ski alpin](images/anatomie-ski.png)
+![Anatomie d'un ski alpin](images/anatomie-ski.webp)
 
 ### Anatomie : comment la forme dicte le comportement
 * **La spatule (l'avant) :** plus large et relevée, elle amorce la courbe dès la mise sur carre (grâce à la *ligne de cotes*, la courbure latérale du ski) et permet de passer au-dessus des irrégularités ou de la neige profonde.
@@ -39,7 +39,7 @@ Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fon
 
 ### Cambre et Rocker : fonctionnement et utilité
 
-![Fonctionnement du cambre et du rocker](images/cambre-rocker.png)
+![Fonctionnement du cambre et du rocker](images/cambre-rocker.webp)
 
 * **Le cambre classique (l'arche sous le pied) :** posé à plat, le milieu du ski ne touche pas le sol. Quand vous montez dessus, votre poids aplatit cette arche, ce qui **répartit la pression uniformément sur toute la longueur de la carre** (de la spatule au talon) et crée un effet ressort dynamique en sortie de virage. *Utilité :* indispensable pour l'accroche sur neige dure, glacée et pour le carving.
 * **Le rocker (relevé précoce de la spatule et/ou du talon) :** le point de contact du ski avec la neige recule vers le pied.
@@ -111,7 +111,7 @@ Contrairement au hors-piste où l'on cherche une répartition proche de **50/50*
 ### C. Le carving (conduite coupée)
 L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage latéral. À la différence du virage parallèle dérapé, on supprime le pivotement forcé des pieds pour laisser la forme du ski couper la neige.
 
-![Comparaison Virage Dérapé vs Carving](images/virage-carving.png)
+![Comparaison Virage Dérapé vs Carving](images/virage-carving.jpg)
 
 1. **Entrée par la carre avant :** bascule franche et précoce des chevilles et genoux vers l'intérieur dès le début du virage. La spatule mord et la ligne de cotes fait tourner le ski toute seule.
 2. **Angulation progressive :** au cœur de la courbe, chargez fortement le ski extérieur (**80 à 90 %**) et rentrez les hanches vers la pente tout en gardant le buste plus vertical pour contrer la force centrifuge.
