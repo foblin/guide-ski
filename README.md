@@ -72,7 +72,7 @@ Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fon
 ### La posture de référence (de bas en haut)
 
 <p align="center">
-  <img src="images/posture-base.png" alt="Posture de base en ski alpin de profil" width="750" />
+  <img src="images/posture-base.webp" alt="Posture de base en ski alpin de profil" width="750" />
   <br />
   <em>Posture de base de profil : flexion articulée, centrage et mains devant — © auteurs / contributeurs du dépôt</em>
 </p>
