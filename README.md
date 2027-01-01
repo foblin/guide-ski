@@ -1,12 +1,12 @@
 # Guide Complet du Ski Alpin : du Chasse-Neige au Freeride
 
-Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir pour progresser en ski alpin : matériel, posture, répartition du poids, techniques de piste, manœuvres, hors-piste (incluant les apports de l'article GUMS Paris sur l'avalement, l'orientation du buste en neige profonde, les trous, la pente raide, la godille et les traversées encombrées), sécurité, exercices pratiques et glossaire complet.
+Un guide technique structuré et illustré couvrant tout ce qu'il faut savoir pour progresser en ski alpin : matériel, posture, gestion des carres, répartition du poids, techniques de piste, manœuvres, hors-piste (incluant les apports de l'article GUMS Paris sur l'avalement, l'orientation du buste en neige profonde, les trous, la pente raide, la godille et les traversées encombrées), sécurité, exercices pratiques et glossaire complet.
 
 ---
 
 ## Sommaire
 1. [Le matériel, l'anatomie du ski et l'entretien](#1-le-matériel-lanatomie-du-ski-et-lentretien)
-2. [Posture globale, répartition du poids et jargon technique](#2-posture-globale-répartition-du-poids-et-jargon-technique)
+2. [Posture globale, gestion des carres, répartition du poids et jargon technique](#2-posture-globale-gestion-des-carres-répartition-du-poids-et-jargon-technique)
 3. [Progression sur piste : du chasse-neige au carving](#3-progression-sur-piste--du-chasse-neige-au-carving)
 4. [Techniques de piste avancées : le problème et la solution](#4-techniques-de-piste-avancées--le-problème-et-la-solution)
 5. [Manœuvres utiles et transitions (pas à pas)](#5-manœuvres-utiles-et-transitions-pas-à-pas)
@@ -24,7 +24,7 @@ Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fon
 <p align="center">
   <img src="images/anatomie-ski.webp" alt="Anatomie d'un ski alpin" width="750" />
   <br />
-  <em>Anatomie d'un ski alpin (vue de dessus) — © auteurs / contributeurs du dépôt</em>
+  <em>Anatomie d'un ski alpin (vue de dessus) — © ridepark.com</em>
 </p>
 
 ### Anatomie : comment la forme dicte le comportement
@@ -43,7 +43,7 @@ Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fon
 <p align="center">
   <img src="images/cambre-rocker.webp" alt="Fonctionnement du cambre et du rocker" width="750" />
   <br />
-  <em>Fonctionnement du cambre classique et du double rocker — © auteurs / contributeurs du dépôt</em>
+  <em>Fonctionnement du cambre classique et du double rocker — © ridepark.com</em>
 </p>
 
 - **Le cambre classique (l'arche sous le pied) :** posé à plat, le milieu du ski ne touche pas le sol. Quand vous montez dessus, votre poids aplatit cette arche, ce qui **répartit la pression uniformément sur toute la longueur de la carre** (de la spatule au talon) et crée un effet ressort dynamique en sortie de virage. *Utilité :* indispensable pour l'accroche sur neige dure, glacée et pour le carving.
@@ -67,17 +67,43 @@ Comprendre la mécanique de son ski permet de comprendre *pourquoi* un geste fon
 
 ---
 
-## 2. Posture globale, répartition du poids et jargon technique
+## 2. Posture globale, gestion des carres, répartition du poids et jargon technique
 
 ### La posture de référence (de bas en haut)
-- **Pieds et appuis :** écartement largeur du bassin sur piste (légèrement plus resserré en poudreuse), poids centré au milieu/légèrement avant du pied.
+
+<p align="center">
+  <img src="images/posture-base.png" alt="Posture de base en ski alpin de profil" width="750" />
+  <br />
+  <em>Posture de base de profil : flexion articulée, centrage et mains devant — © auteurs / contributeurs du dépôt</em>
+</p>
+
+- **Pieds et appuis :** écartement largeur du bassin sur piste (légèrement plus resserré en poudreuse). Le **centre de gravité** se projette à l'aplomb du milieu du ski (ni sur les talons, ni en chute libre sur les orteils).
+- **Point d'appui plantaire (virage parallèle) :** lors du transfert sur le ski extérieur, le point de pression se situe sur l'intérieur de la chaussure, **légèrement en arrière du gros orteil** (plutôt que sous l'orteil lui-même ou sur le talon), pour stabiliser l'équilibre et garder les skis parallèles.
+- **Nuance pédagogique (piste débutant/intermédiaire vs freeride/compétition) :** si la dissociation buste/jambes reste la référence en carving, en godille et en neige profonde (cf. GUMS Paris), l'apprentissage du virage parallèle de base tolère — voire utilise — un **engagement progressif des hanches et des épaules dans le sens de la courbe** pour faciliter le pivotement.
 - **« Tibias souples » (explication concrète) :** ce n'est **pas** se pencher en avant du buste jambes tendues. C'est maintenir un **contact permanent, vivant et élastique** entre l'avant du tibia et la languette de la chaussure grâce à une cheville mobile :
   - *En amorti (flexion) :* la cheville se ferme un peu sans jamais décoller le talon.
   - *En rebond (extension) :* on repousse la neige sans perdre ce contact avant, ce qui empêche le bassin de partir en arrière.
-- **Genoux et hanches :** déverrouillés, légèrement fléchis pour absorber le relief. Les hanches restent alignées au-dessus des pieds (jamais « assises » au-dessus des talons).
-- **Buste et épaules :** gainés, orientés globalement vers l'aval (le bas de la pente).
-- **Mains et bras :** mains **devant soi** à hauteur du bassin (un peu plus hautes et écartées en poudreuse), coudes fléchis à ~90°, visibles dans le champ de vision périphérique.
+- **Triple flexion (chevilles, genoux, hanches) :** les trois articulations travaillent ensemble comme un système de suspension. Un « blocage » d'une seule d'entre elles (ex. genoux pliés mais hanches reculées) casse l'équilibre.
+- **Buste et épaules :** gainés, orientés globalement vers l'aval (le bas de la pente), sans s'affaisser sur les cuisses.
+- **Mains et bras :** mains **devant soi** à hauteur du bassin (un peu plus hautes et écartées en poudreuse), coudes fléchis à ~90°, bâtons orientés vers l'arrière/le bas, visibles dans le champ de vision périphérique.
 - **Regard :** porté 10 à 15 mètres devant pour anticiper le relief et la qualité de neige, jamais sur les spatules.
+
+### Gestion des carres : quelles carres utiliser et éviter les fautes de carre
+
+Chaque ski possède deux carres : la **carre interne** (côté intérieur du ski, vers l'autre jambe) et la **carre externe** (côté extérieur du ski). En virage, **le ski extérieur (aval) engage sa carre interne** et **le ski intérieur (amont) engage sa carre externe** pour rester parallèles.
+
+| Situation | Carres sollicitées | Conseil pratique |
+| :--- | :--- | :--- |
+| **Schuss / liaison à plat** | Aucune (semelle à plat) | Garder les chevilles neutres ; éviter toute bascule latérale involontaire. |
+| **Chasse-neige (freinage / virage)** | Carres internes des deux skis | Répartir l'effort et charger le ski opposé au virage. |
+| **Traversée / dérapage contrôlé** | Carre aval (carre interne du ski du bas, carre externe du ski du haut) | Doser l'angle avec les genoux : plus on incline vers la vallée, plus ça dérape. |
+| **Virage parallèle / carving** | Ski extérieur sur carre interne ; ski intérieur sur carre externe | Bascule progressive et coordonnée des deux jambes sous un buste stable. |
+| **Poudreuse profonde** | Très peu de carre (conduite quasi à plat) | Éviter de « planter » la carre interne du ski intérieur qui ferait plonger. |
+
+#### Comment éviter et rattraper les fautes de carre
+- **Faute de carre d'entrée (la spatule accroche au déclenchement) :** souvent due à une bascule trop brutale à plat ou à une neige irrégulière. *Prévention :* alléger légèrement avant de basculer, garder un appui centré (pas sur l'arrière) et anticiper le changement de pente.
+- **Faute de carre en traversée / fin de courbe (le ski « part » sous soi) :** causée par une carre trop engagée alors que le corps est en arrière ou que le ski intérieur accroche en sens inverse. *Prévention :* relâcher l'angle en fin d'arc, maintenir les genoux parallèles et ne jamais forcer une carre à contre-pied.
+- **Réflexe de rattrapage :** si une carre accroche légèrement, **ne vous jetez pas vers l'intérieur avec le buste** ; allégez très brièvement en fléchissant/remontant de façon souple pour libérer le ski, puis remettez-le dans l'axe.
 
 ### La répartition du poids sur piste (vs hors-piste)
 Contrairement au hors-piste où l'on cherche une répartition proche de **50/50** pour flotter, **sur piste damée, le poids n'est presque jamais équilibré entre les deux pieds dès qu'on n'est plus en ligne droite** :
@@ -108,10 +134,10 @@ Contrairement au hors-piste où l'on cherche une répartition proche de **50/50*
 > En chasse-neige, le ski extérieur est *déjà* orienté vers l'intérieur de la courbe (en « V ») et *déjà* incliné sur sa carre interne : charger ce ski suffit donc à le faire tourner. En revanche, lorsque les skis sont **parallèles et à plat**, transférer 80 % du poids sur un ski ne fait pas tourner — on continue simplement tout droit sur un seul pied. En virage parallèle, le transfert de poids doit donc impérativement s'accompagner d'un **pivotement des jambes** et d'une **bascule des genoux**.
 
 ### B. Le virage parallèle (dérapé / contrôlé) — dans l'ordre chronologique
-1. **Déclenchement :** en fin de traversée, allégez les skis par une légère extension vers le haut (passage bref par un équilibre 50/50) et plantez le bâton aval devant vous.
-2. **Pivotement et bascule modérée des genoux :** pivotez les deux pieds ensemble sous un buste qui reste face à la pente (moteur de direction) tout en inclinant modérément les chevilles et les genoux vers l'intérieur de la courbe pour que la carre morde (moteur d'accroche).
-3. **Mise en charge (milieu de virage) :** transférez progressivement **70 à 80 % du poids** sur le nouveau ski extérieur ; les skis restent parallèles.
-4. **Sortie de virage :** dosez l'angle de carre et la flexion pour contrôler la vitesse avant d'enchaîner.
+1. **Déclenchement :** sur une piste verte ou bleue avec un léger élan (trop lentement, la décomposition est plus ardue), allégez par une extension/redressement et amorcez le passage d'un pied à l'autre.
+2. **Pivotement et bascule modérée des genoux :** relâchez chevilles et genoux (roulement de cheville) pour incliner les deux skis ensemble, pivotez-les en parallèle et accompagnez si besoin par un léger engagement bassin/épaules dans le sens du virage.
+3. **Mise en charge (milieu de virage) :** transférez progressivement **70 à 80 % du poids** sur le nouveau ski extérieur (appui intérieur légèrement en arrière du gros orteil).
+4. **Sortie de virage :** abaissez-vous progressivement (**flexion de conduite**) pour entretenir le dérapage contrôlé, freiner et revenir en traversée avant d'enchaîner.
 
 ### C. Le carving (conduite coupée)
 L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage latéral. À la différence du virage parallèle dérapé, on supprime le pivotement forcé des pieds pour laisser la forme du ski couper la neige.
@@ -119,7 +145,7 @@ L'objectif est de laisser **deux rails fins** dans la neige sans aucun dérapage
 <p align="center">
   <img src="images/virage-carving.jpg" alt="Comparaison Virage Dérapé vs Carving" width="750" />
   <br />
-  <em>Comparaison des traces : Virage Parallèle Dérapé vs Carving — © auteurs / contributeurs du dépôt</em>
+  <em>Comparaison des traces : Virage Parallèle Dérapé vs Carving — © mementoski.com</em>
 </p>
 
 1. **Entrée par la carre avant :** bascule franche et précoce des chevilles et genoux vers l'intérieur dès le début du virage. La spatule mord et la ligne de cotes fait tourner le ski toute seule.
@@ -382,8 +408,9 @@ Pratique axée sur la créativité, les modules (kickers, rails, boxes) et l'eng
 ## 9. Ressources complémentaires & Crédits
 
 - **Autres conseils utiles en montagne :** [Conseils techniques — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques)
+- Vidéo de référence virage parallèle : Le Moniteur De Ski — Ski parallèle https://www.youtube.com/watch?v=0La-sO7LYLc
 - **Crédits images :**
   - `images/gums-schema-01-bosses.png` à `images/gums-schema-09-traversee.png` : © 2026 GUMS Paris — Philippe Ungerer, avec l'aide de David Game et Dominique Gosset. Source : [Conseils pour skier mieux — GUMS Paris](https://www.gumsparis.asso.fr/index.php/conseils-techniques/163-conseils-skier-mieux).
-- `images/anatomie-ski.webp`, `images/cambre-rocker.webp` © https://ridepark.com/ (https://ridepark.com/ski/bases-ski/les-differentes-parties-dun-ski/
-  - `images/virage-carving.jpg` © https://mementoski.com/ 'https://mementoski.com/progression-ski/ski-classe-4/ski-classe-4-virages/)
-  - `images/virage-carving.jpg`, `images/bosses.png` : schémas pédagogiques créés / générés pour ce guide — © auteurs / contributeurs du dépôt `foblin/guide-ski`.
+  - `images/anatomie-ski.webp`, `images/cambre-rocker.webp` : © [Ridepark](https://ridepark.com/ski/bases-ski/les-differentes-parties-dun-ski/).
+  - `images/virage-carving.jpg` : © [MementoSki](https://mementoski.com/progression-ski/ski-classe-4/ski-classe-4-virages/).
+  - `images/bosses.png`, `images/posture-base.png` : schémas pédagogiques créés / générés pour ce guide — © auteurs / contributeurs du dépôt `foblin/guide-ski`.
